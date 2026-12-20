@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="860" viewBox="0 0 1500 860">
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M0 26V0H26" fill="none" stroke="#a0937b" opacity=".3"/>
+    </pattern>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 8 8 0" stroke="#514134" opacity=".4"/>
+    </pattern>
+    <g id="trace" stroke-width="2.5">
+      <path d="M0 72H105L199 166H293M0 95H95L190 190H250L291 231H394M0 122H84L119 157V224L163 268M0 183H49L87 221V317"/>
+      <g fill="#fff6e6">
+        <circle cx="293" cy="166" r="7"/><circle cx="394" cy="231" r="7"/>
+        <circle cx="163" cy="268" r="7"/><circle cx="87" cy="317" r="7"/>
+      </g>
+    </g>
+    <g id="ports" fill="#fff6e6" stroke-width="3">
+      <circle cx="0" cy="0" r="13"/><circle cx="0" cy="86" r="13"/><circle cx="0" cy="172" r="13"/>
+    </g>
+    <g id="layer" stroke-width="2">
+      <path d="M0 0 98 0M0 0 98 86M0 0 98 172M0 86 98 0M0 86 98 86M0 86 98 172M0 172 98 0M0 172 98 86M0 172 98 172"/>
+    </g>
+    <g id="terminal" fill="#fffaef">
+      <rect x="-29" y="-20" rx="4" width="58" height="40"/>
+      <path d="M0 20V31M-16 31H16"/>
+      <path d="M-17 -8 -8 0 -17 8M0 8H12" stroke="#b14b2d"/>
+    </g>
+  </defs>
+  <rect width="1500" height="860" fill="#fff7e9"/>
+  <rect width="1500" height="860" fill="url(#grid)"/>
+  <g stroke="#554a3b" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2">
+    <path d="M0 10H1500M0 17L1500 18M0 809H1500M0 816H1500M0 849H1500M0 854H1500"/>
+    <path fill="url(#hatch)" d="M0 817H1500V850H0"/>
+    <use href="#trace"/><use href="#trace" transform="translate(1500 0) scale(-1 1)"/>
+    <g stroke="#af4628">
+      <use href="#trace" transform="translate(0 812) scale(1 -.7)"/>
+      <use href="#trace" transform="translate(1500 812) scale(-1 -.7)"/>
+    </g>
+    <!-- Fully connected layers -->
+    <g transform="translate(129 342) rotate(-1)">
+      <use href="#layer"/><use href="#layer" x="98"/>
+      <path d="M196 0 294 43 196 86 294 129 196 172M196 0 294 129M196 172 294 43"/>
+      <use href="#ports"/><use href="#ports" x="98" stroke="#b44727"/><use href="#ports" x="196"/>
+      <circle cx="294" cy="43" r="13" fill="#b44727"/><circle cx="294" cy="129" r="13" fill="#b44727"/>
+      <path d="M96 222Q175 213 265 220" stroke="#b44727" stroke-width="3"/>
+    </g>
+    <!-- Star network -->
+    <g transform="translate(1235 409) rotate(1)" stroke-width="3">
+      <path d="M0 0V-95M0 0H-130M0 0H130M0 0V75H-98V114M0 75H98V114"/>
+      <rect x="-38" y="-17" width="76" height="34" fill="#bc502d" rx="5"/>
+      <path d="M-24 0H-20M-9 0H-5M6 0H10M21 0H25" stroke="#fff8eb" stroke-width="5"/>
+      <use href="#terminal" y="-95"/><use href="#terminal" x="-130"/><use href="#terminal" x="130"/>
+      <use href="#terminal" x="-98" y="114"/><use href="#terminal" x="98" y="114"/>
+    </g>
+  </g>
+</svg>
